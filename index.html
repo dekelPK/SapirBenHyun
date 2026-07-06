@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ספיר בן חיון — יוצרת תוכן</title>
+  <meta name="description" content="ספיר בן חיון — יוצרת תוכן" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=1" />
+</head>
+<body>
+
+  <!-- INTRO LOADER -->
+  <div class="intro" id="intro">
+    <div class="intro-inner">
+      <span class="intro-name">ספיר בן חיון</span>
+      <span class="intro-line"></span>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- GRAIN OVERLAY -->
+  <div class="grain"></div>
+
+  <!-- HERO (TODO: replace with a real photo — add <img class="hero-photo" id="heroPhoto" src="your-photo.jpg" alt="ספיר"> right after hero-mesh) -->
+  <section class="hero">
+    <div class="hero-mesh"></div>
+    <div class="hero-deco" data-parallax="0.12">ס</div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">יוצרת תוכן</p>
+      <h1 class="hero-name">
+        <span class="line-mask"><span class="line" data-split>ספיר</span></span>
+        <span class="line-mask"><em class="line" data-split>בן חיון</em></span>
+      </h1>
+      <p class="hero-sub reveal-up">אופנה &nbsp;·&nbsp; יופי &nbsp;·&nbsp; לייפסטייל</p>
+      <div class="hero-btns reveal-up">
+        <a href="https://www.instagram.com/sapirbenhyun" target="_blank" rel="noopener" class="btn btn-light magnetic">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+        <a href="https://www.tiktok.com/@sapirbenhyun" target="_blank" rel="noopener" class="btn btn-outline-light magnetic">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.74a4.85 4.85 0 01-1.01-.05z"/></svg>
+          TikTok
+        </a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">גלול</span>
+    </div>
+  </section>
+
+  <!-- ABOUT (TODO: replace bio text below with her real bio / Instagram bio) -->
+  <section class="about reveal">
+    <div class="about-deco" data-parallax="0.15">ספיר</div>
+    <div class="about-inner">
+      <span class="label">עליי</span>
+      <h2>היי, אני <em>ספיר</em></h2>
+      <p class="about-bio">
+        יוצרת תוכן שאוהבת לשתף רגעים, סגנון והשראה מהיום-יום —
+        קצת אופנה, קצת יופי, והרבה אמת. ✨
+      </p>
+      <p class="about-bio">
+        כאן תמצאו את הדברים שאני באמת אוהבת: לוקים, טרנדים וטיפים —
+        בלי סינון מיותר, רק תוכן אמיתי שכיף לצרוך.
+      </p>
+    </div>
+    <div class="cat-strip">
+      <div class="cat-card tilt" style="--c1:#c471ed;--c2:#f64f59">
+        <span class="cat-icon">👗</span>
+        <span class="cat-name">אופנה</span>
+      </div>
+      <div class="cat-card tilt" style="--c1:#ff9a9e;--c2:#fecfef">
+        <span class="cat-icon">💄</span>
+        <span class="cat-name">יופי</span>
+      </div>
+      <div class="cat-card tilt" style="--c1:#f7971e;--c2:#ffd200">
+        <span class="cat-icon">✨</span>
+        <span class="cat-name">לייפסטייל</span>
+      </div>
+      <div class="cat-card tilt" style="--c1:#4facfe;--c2:#00f2fe">
+        <span class="cat-icon">🎥</span>
+        <span class="cat-name">תוכן</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLABS (TODO: fill in with real brand collaborations once available) -->
+  <section class="collabs reveal">
+    <div class="collabs-header">
+      <span class="label">שיתופי פעולה</span>
+      <h2>בואו <em>נעבוד יחד</em></h2>
+      <p class="collabs-sub">פתוחה לשיתופי פעולה עם מותגים שמתאימים לסגנון שלי</p>
+    </div>
+    <div class="collabs-grid">
+      <div class="collab-card tilt" style="--c1:#c471ed;--c2:#f64f59">
+        <span class="collab-emoji">👗</span>
+        <h3 class="collab-name">אופנה</h3>
+        <p class="collab-desc">שיתופי פעולה עם מותגי אופנה וסטיילינג</p>
+      </div>
+      <div class="collab-card tilt" style="--c1:#ff9a9e;--c2:#fecfef">
+        <span class="collab-emoji">💄</span>
+        <h3 class="collab-name">יופי</h3>
+        <p class="collab-desc">קוסמטיקה, טיפוח ומוצרי יופי</p>
+      </div>
+      <div class="collab-card tilt" style="--c1:#f7971e;--c2:#ffd200">
+        <span class="collab-emoji">✨</span>
+        <h3 class="collab-name">לייפסטייל</h3>
+        <p class="collab-desc">תוכן חיים אמיתי שמדבר אל הקהל</p>
+      </div>
+      <div class="collab-card tilt" style="--c1:#4facfe;--c2:#00f2fe">
+        <span class="collab-emoji">📍</span>
+        <h3 class="collab-name">מקומות</h3>
+        <p class="collab-desc">מסעדות, בתי קפה ומקומות מומלצים</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REELS (TODO: replace with real reel links + thumbnails from her Instagram) -->
+  <section class="reels reveal">
+    <div class="reels-blob reels-blob--1"></div>
+    <div class="reels-blob reels-blob--2"></div>
+    <div class="reels-blob reels-blob--3"></div>
+    <div class="reels-header">
+      <span class="label">העבודות שלי</span>
+      <h2>ריילס <em>אחרונים</em></h2>
+    </div>
+    <div class="reels-grid">
+      <a href="https://www.instagram.com/sapirbenhyun" target="_blank" rel="noopener" class="reel-card tilt" style="--g1:#c471ed;--g2:#f64f59;--delay:0s">
+        <div class="reel-overlay"></div>
+        <div class="reel-tag">👗 אופנה</div>
+        <div class="reel-play-wrap">
+          <div class="reel-pulse"></div>
+          <div class="reel-play">▶</div>
+        </div>
+        <div class="reel-bottom">
+          <span class="reel-ig">@sapirbenhyun</span>
+          <span class="reel-badge">Reel</span>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/sapirbenhyun" target="_blank" rel="noopener" class="reel-card tilt" style="--g1:#ff9a9e;--g2:#fecfef;--delay:0.12s">
+        <div class="reel-overlay"></div>
+        <div class="reel-tag">💄 יופי</div>
+        <div class="reel-play-wrap">
+          <div class="reel-pulse"></div>
+          <div class="reel-play">▶</div>
+        </div>
+        <div class="reel-bottom">
+          <span class="reel-ig">@sapirbenhyun</span>
+          <span class="reel-badge">Reel</span>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/sapirbenhyun" target="_blank" rel="noopener" class="reel-card tilt" style="--g1:#f7971e;--g2:#ffd200;--delay:0.24s">
+        <div class="reel-overlay"></div>
+        <div class="reel-tag">✨ לייפסטייל</div>
+        <div class="reel-play-wrap">
+          <div class="reel-pulse"></div>
+          <div class="reel-play">▶</div>
+        </div>
+        <div class="reel-bottom">
+          <span class="reel-ig">@sapirbenhyun</span>
+          <span class="reel-badge">Reel</span>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/sapirbenhyun" target="_blank" rel="noopener" class="reel-card tilt" style="--g1:#4facfe;--g2:#00f2fe;--delay:0.36s">
+        <div class="reel-overlay"></div>
+        <div class="reel-tag">📍 מקומות</div>
+        <div class="reel-play-wrap">
+          <div class="reel-pulse"></div>
+          <div class="reel-play">▶</div>
+        </div>
+        <div class="reel-bottom">
+          <span class="reel-ig">@sapirbenhyun</span>
+          <span class="reel-badge">Reel</span>
+        </div>
+      </a>
+    </div>
+    <a href="https://www.instagram.com/sapirbenhyun" target="_blank" rel="noopener" class="reels-more magnetic">לכל התוכן ↗</a>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal">
+    <h2>בואו <em>נדבר</em></h2>
+    <p>מותג? יש לכם מוצר שמתאים לי? דברו איתי באינסטגרם</p>
+    <div class="cta-btns">
+      <a href="https://ig.me/m/sapirbenhyun" target="_blank" rel="noopener" class="btn btn-ig-full magnetic">שלחו לי הודעה 💬</a>
+      <a href="https://www.instagram.com/sapirbenhyun" target="_blank" rel="noopener" class="btn btn-dark magnetic">@sapirbenhyun</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>ספיר בן חיון</span><span class="dot">—</span>
+        <span>@sapirbenhyun</span><span class="dot">—</span>
+        <span>אופנה · יופי · לייפסטייל</span><span class="dot">—</span>
+        <span>ספיר בן חיון</span><span class="dot">—</span>
+        <span>@sapirbenhyun</span><span class="dot">—</span>
+        <span>אופנה · יופי · לייפסטייל</span><span class="dot">—</span>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 ספיר בן חיון &nbsp;·&nbsp; עשוי באהבה ❤️</p>
+  </footer>
+
+  <!-- FLOATING IG BUTTON -->
+  <a href="https://ig.me/m/sapirbenhyun" target="_blank" rel="noopener" class="fab" id="fab" aria-label="שלחו לי הודעה">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+  </a>
+
+  <script src="app.js?v=1"></script>
+</body>
+</html>
